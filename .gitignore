@@ -1,0 +1,64 @@
+# 依赖目录
+/vendor/
+/node_modules/
+
+# 环境文件
+.env
+.env.production
+.env.testing
+
+# 应用缓存和日志
+/storage/*.key
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/views/
+/storage/logs/
+
+# 编译文件
+/bootstrap/cache/
+
+# 测试相关
+.phpunit.result.cache
+
+# IDE文件
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 前端构建文件
+/public/build/
+/public/hot
+/public/storage
+
+# 备份文件
+*.backup
+*.bak
+
+# 临时文件
+*.tmp
+*.temp
+
+# 日志文件
+*.log
+
+# 上传文件（根据实际情况调整）
+/public/uploads/
+/storage/app/public/
+
+# Composer
+composer.lock
+composer.phar
+
+# 可执行文件
+*.exe
+*.dll
+
+# 文档
+*.pdf
+*.doc
+*.docx
